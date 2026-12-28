@@ -1,0 +1,8 @@
+{"name":"Open films","items":[
+{"id":"bbb","title":"Big Buck Bunny","year":2008,"genres":["Animation","Comedy","Family"],"overview":"A gentle giant rabbit gets even with three bullying rodents. Blender Foundation, CC BY 3.0.",
+"sources":[{"label":"Adaptive HLS","url":"https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"}]},
+{"id":"sintel","title":"Sintel","year":2010,"genres":["Fantasy","Adventure","Animation"],"overview":"A young woman searches for the baby dragon she once cared for. Blender Foundation, CC BY 3.0.",
+"sources":[{"label":"Adaptive HLS","url":"https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8"}]},
+{"id":"tos","title":"Tears of Steel","year":2012,"genres":["Sci-Fi","Action"],"overview":"Scientists in Amsterdam try to rescue the world from robots. Blender Foundation, CC BY 3.0.",
+"sources":[{"label":"Adaptive HLS","url":"https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"}]}
+]}
